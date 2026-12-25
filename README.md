@@ -1,8 +1,11 @@
 # Timo Lassmann
 
-I'm a scientist at The Kids Research Institute Australia in Perth, where I head the Precision Health research theme. I use AI and computation to study disease, with a focus on rare diseases
+I'm a scientist at The Kids Research Institute Australia in Perth, where I head the
+Precision Health research theme.
 
-Many children with a suspected genetic condition have a genome sequence but no clear diagnosis. My group builds computational and AI methods to help interpret genetic variants, reach a diagnosis and look for treatment options.
+My group uses AI to help children with rare diseases. Many of them have had their
+genome sequenced but still have no diagnosis. We build tools that interpret genetic
+variants, narrow down the cause and look for treatment options.
 
 ## Software
 
