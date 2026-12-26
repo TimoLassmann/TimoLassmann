@@ -19,6 +19,6 @@ variants, narrow down the cause and look for treatment options.
 - [Jaketto](https://github.com/TimoLassmann/jaketto) is a music player.
 - [pml_system](https://github.com/TimoLassmann/pml_system) is an implementation of the primordial particle system in C: simple rules that produce patterns that look alive.
 
-<img src="images/jaketto.png" height="200" alt="Jaketto cover"> <img src="images/pps.png" height="200" alt="Particle system">
+<img src="images/jaketto.png" height="100" alt="Jaketto cover"> <img src="images/pps.png" height="100" alt="Particle system">
 
 If you work on something related, or one of these tools breaks, open an issue or get in touch.
